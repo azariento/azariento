@@ -1,16 +1,48 @@
-## Hi there 👋
+# Azar Taghizade
 
-<!--
-**azariento/azariento** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a second-year Artificial Intelligence Systems student at VILNIUS TECH,
+pursuing a career in artificial intelligence engineering and development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interest in AI comes from its continuous evolution, the complexity of
+the problems it can solve, and the underlying mechanisms that make these
+capabilities possible. I enjoy exploring the mathematical foundations of
+AI and understanding how theoretical concepts are translated into
+practical implementations.
+
+## Current Focus
+
+Alongside my university studies, I'm developing my knowledge of machine
+learning and data science through independent study and practical projects.
+
+My current focus includes:
+
+- Supervised and unsupervised machine learning
+- Exploratory data analysis and visualization
+- Data preprocessing and feature engineering
+- Model training and evaluation
+
+## Areas of Interest
+
+- Artificial Intelligence Engineering
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Generative AI
+- Applied Mathematics
+
+## Technical Skills
+
+| Category | Technologies |
+|----------|--------------|
+| Programming Languages | Python, C++, MATLAB |
+| Machine Learning | Scikit-learn |
+| Data Analysis | Pandas, NumPy |
+| Data Visualization | Matplotlib |
+| Databases | MySQL |
+| Web Development | Flask, Node.js, Express |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/azar-taghizade-1b7a25428/)
