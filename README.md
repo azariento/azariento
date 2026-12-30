@@ -53,4 +53,4 @@ My current focus includes:
 ## Contact
 
 - LinkedIn: [Azar Taghizade](https://www.linkedin.com/in/azar-taghizade-1b7a25428/)
-- Email: [azartagizade@outlook.com](mailto:azartagizade@outlook.com)
+- Email: [azartaghizade@outlook.com](mailto:azartaghizade@outlook.com)
