@@ -38,11 +38,19 @@ My current focus includes:
 |----------|--------------|
 | Programming Languages | Python, C++, MATLAB |
 | Machine Learning | Scikit-learn |
+| Deep Learning | Keras |
 | Data Analysis | Pandas, NumPy |
-| Data Visualization | Matplotlib |
+| Data Visualization | Matplotlib, Seaborn |
 | Databases | MySQL |
-| Web Development | Flask, Node.js, Express |
+
+## Tools & Development Environment
+
+- Version Control: Git, GitHub
+- Development Environments: Visual Studio Code, Jupyter Notebook
+- Cloud Platforms: Google Colab, Google Cloud
+- Data Science Platforms: Kaggle
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/azar-taghizade-1b7a25428/)
+- LinkedIn: [Azar Taghizade](https://www.linkedin.com/in/azar-taghizade-1b7a25428/)
+- Email: [azartagizade@outlook.com](mailto:azartagizade@outlook.com)
